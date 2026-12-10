@@ -18,11 +18,6 @@ Hi - I'm ShadowFlame, a Munich-based Gymnasium student and part‑time coder. I 
 - Tools that solve problems I invented  
 - Prototypes that will probably haunt me later
 
-### (Un)Notable projects
-| Project | What went wrong |
-|---|---|
-| Is this AI? - Chrome Extension | Nothing (yet) |
-
 ### Contact 
 - Email: shadow_flame_fox@web.de (response time: 2–3 business years)
 
